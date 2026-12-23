@@ -6,3 +6,12 @@ npm-debug.log
 .coverage.*
 .env
 .aws
+
+# Exclude dev, test, and Docker metadata from build context
+tests/
+.eslintrc.json
+.prettierrc.json
+.gitignore
+.dockerignore
+Dockerfile
+LICENSE
